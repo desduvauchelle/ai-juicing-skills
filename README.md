@@ -22,13 +22,17 @@ npx skills@latest add desduvauchelle/ai-juicing-skills --skill '*'
 | Skill | What it does | Download |
 | --- | --- | --- |
 | [Show Your Receipts](skills/show-your-receipts/SKILL.md) | Investigate before acting. Check code, runtime behavior, or current sources and show what drove the decision. | [Single-skill ZIP](dist/show-your-receipts.zip) |
+| [Investigate](skills/investigate/SKILL.md) | Trace and explain a problem, then describe what you would change while leaving the project untouched. | [Single-skill ZIP](dist/investigate.zip) |
+| [Fail Loud](skills/fail-loud/SKILL.md) | Make failures and degraded results visible to users, and verify which path actually ran. | [Single-skill ZIP](dist/fail-loud.zip) |
 | [Thread Card](skills/thread-card/SKILL.md) | Close a work thread with a five-second read of the ask, status, and proof. | [Single-skill ZIP](dist/thread-card.zip) |
 | [Walk Me Through It](skills/walk-me-through-it/SKILL.md) | Talk through your app like you would with a teammate. The agent turns the recording into one brief and can work through the fixes and improvements as a batch. | [Single-skill ZIP](dist/walk-me-through-it.zip) |
 | [Notes to Action Plan](skills/notes-to-action-plan/SKILL.md) | Organizes rough notes into decisions, next actions, and questions. Keeps missing owners and dates explicit. | [Single-skill ZIP](dist/notes-to-action-plan.zip) |
 
 [Download all skills as a ZIP](dist/ai-juicing-skills-all.zip). Extract it to get every skill folder under `skills/`. For agents that accept uploads, use the individual ZIPs.
 
-To have your agent investigate before acting and use a card at the end of work threads by default, copy the standing instructions for [Show Your Receipts](skills/show-your-receipts/SKILL.md#standing-instruction) and [Thread Card](skills/thread-card/SKILL.md#standing-instruction) into your `AGENTS.md` or `CLAUDE.md`. For Walk Me Through It, attach a recording or give the agent its local path and say what you’d like it to do with your feedback.
+To use a skill as a standing rule, copy its standing instruction into your `AGENTS.md` or `CLAUDE.md`. [Show Your Receipts](skills/show-your-receipts/SKILL.md#standing-instruction) sets an evidence standard for changes. [Investigate](skills/investigate/SKILL.md#standing-instruction) gives you a way to ask for findings before deciding whether to edit. [Fail Loud](skills/fail-loud/SKILL.md#standing-instruction) and [Thread Card](skills/thread-card/SKILL.md#standing-instruction) also have standing instructions.
+
+For Walk Me Through It, attach a recording or give the agent its local path and say what you’d like it to do with your feedback.
 
 ## Install by platform
 
