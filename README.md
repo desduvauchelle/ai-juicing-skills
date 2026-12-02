@@ -11,7 +11,7 @@ Run one of these commands from your project. The installer lets you choose your 
 npx skills@latest add desduvauchelle/ai-juicing-skills
 
 # Install a single skill by name
-npx skills@latest add desduvauchelle/ai-juicing-skills --skill show-me-the-bug
+npx skills@latest add desduvauchelle/ai-juicing-skills --skill walk-me-through-it
 
 # Install every skill for the agents you choose
 npx skills@latest add desduvauchelle/ai-juicing-skills --skill '*'
@@ -23,12 +23,12 @@ npx skills@latest add desduvauchelle/ai-juicing-skills --skill '*'
 | --- | --- | --- |
 | [Show Your Receipts](skills/show-your-receipts/SKILL.md) | Investigate before acting. Check code, runtime behavior, or current sources and show what drove the decision. | [Single-skill ZIP](dist/show-your-receipts.zip) |
 | [Thread Card](skills/thread-card/SKILL.md) | Close a work thread with a five-second read of the ask, status, and proof. | [Single-skill ZIP](dist/thread-card.zip) |
-| [Show Me the Bug](skills/show-me-the-bug/SKILL.md) | Turn a screen recording into a timestamped debugging prompt and use it to reproduce and fix the issue. | [Single-skill ZIP](dist/show-me-the-bug.zip) |
+| [Walk Me Through It](skills/walk-me-through-it/SKILL.md) | Talk through your app like you would with a teammate. The agent turns the recording into one brief and can work through the fixes and improvements as a batch. | [Single-skill ZIP](dist/walk-me-through-it.zip) |
 | [Notes to Action Plan](skills/notes-to-action-plan/SKILL.md) | Organizes rough notes into decisions, next actions, and questions. Keeps missing owners and dates explicit. | [Single-skill ZIP](dist/notes-to-action-plan.zip) |
 
 [Download all skills as a ZIP](dist/ai-juicing-skills-all.zip). Extract it to get every skill folder under `skills/`. For agents that accept uploads, use the individual ZIPs.
 
-To have your agent investigate before acting and use a card at the end of work threads by default, copy the standing instructions for [Show Your Receipts](skills/show-your-receipts/SKILL.md#standing-instruction) and [Thread Card](skills/thread-card/SKILL.md#standing-instruction) into your `AGENTS.md` or `CLAUDE.md`. For Show Me the Bug, attach a recording or give the agent its local path.
+To have your agent investigate before acting and use a card at the end of work threads by default, copy the standing instructions for [Show Your Receipts](skills/show-your-receipts/SKILL.md#standing-instruction) and [Thread Card](skills/thread-card/SKILL.md#standing-instruction) into your `AGENTS.md` or `CLAUDE.md`. For Walk Me Through It, attach a recording or give the agent its local path and say what you’d like it to do with your feedback.
 
 ## Install by platform
 

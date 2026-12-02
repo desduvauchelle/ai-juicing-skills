@@ -3,7 +3,7 @@
 If FFmpeg and FFprobe are already available, use them with the original recording as input and write inspection files to a temporary folder. Set `recording` to the local file path.
 
 ```sh
-frames_dir="$(mktemp -d "${TMPDIR:-/tmp}/bug-recording.XXXXXX")"
+frames_dir="$(mktemp -d "${TMPDIR:-/tmp}/walkthrough.XXXXXX")"
 ffprobe -v error -show_entries format=duration:stream=index,codec_type -of json "$recording"
 ffmpeg -hide_banner -loglevel error -i "$recording" -vf fps=1/5:round=up "$frames_dir/overview-%04d.png"
 ffmpeg -hide_banner -loglevel error -ss 00:00:12.500 -i "$recording" -frames:v 1 "$frames_dir/detail-12.500.png"
