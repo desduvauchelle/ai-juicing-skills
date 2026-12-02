@@ -17,8 +17,6 @@ npx skills@latest add desduvauchelle/ai-juicing-skills --skill notes-to-action-p
 npx skills@latest add desduvauchelle/ai-juicing-skills --skill '*'
 ```
 
-While the catalog is private, installation and downloads require GitHub access to this repository. The CLI can use your existing Git or GitHub CLI credentials. [Private repository installation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#private-repositories)
-
 ## Browse and download
 
 | Skill | What it does | Download |
