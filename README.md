@@ -1,17 +1,31 @@
 # AI Juicing Skills
 
-Small, reusable workflows for AI assistants. Each skill lives in its own folder under `skills/` and starts with a `SKILL.md`.
+Reusable workflows for AI assistants. The catalog currently contains one demo skill.
+
+## Install with the Skills CLI
+
+Run one of these commands from your project. The installer lets you choose your agent and installs the skills in the current project by default. Add `--global` to install for your user across projects. [Skills CLI documentation](https://github.com/vercel-labs/skills)
+
+```sh
+# Choose which skills to install
+npx skills@latest add desduvauchelle/ai-juicing-skills
+
+# Install a single skill by name
+npx skills@latest add desduvauchelle/ai-juicing-skills --skill notes-to-action-plan
+
+# Install every skill for the agents you choose
+npx skills@latest add desduvauchelle/ai-juicing-skills --skill '*'
+```
+
+While the catalog is private, installation and downloads require GitHub access to this repository. The CLI can use your existing Git or GitHub CLI credentials. [Private repository installation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#private-repositories)
+
+## Browse and download
 
 | Skill | What it does | Download |
 | --- | --- | --- |
 | [Notes to Action Plan](skills/notes-to-action-plan/SKILL.md) | Organizes rough notes into decisions, next actions, and questions. Keeps missing owners and dates explicit. | [Single-skill ZIP](dist/notes-to-action-plan.zip) |
 
-[Download all skills](dist/ai-juicing-skills-all.zip). The collection currently contains one skill.
-
-## Select one or install all
-
-- **Select one** — Use its individual ZIP for a supported upload, or extract the ZIP to get its named skill folder.
-- **Install all** — Extract the collection ZIP. For local agents, copy each named folder inside the extracted `skills/` directory to the destination below. For upload-based installs, use each skill’s individual ZIP in turn. The collection ZIP is for extraction.
+[Download all skills as a ZIP](dist/ai-juicing-skills-all.zip). Extract it to get every skill folder under `skills/`. For agents that accept uploads, use the individual ZIPs.
 
 ## Install by platform
 
@@ -42,8 +56,8 @@ For example, a Codex project install ends at `.agents/skills/notes-to-action-pla
 
 Open the skill’s `SKILL.md`. Paste the Markdown after its YAML header into your agent’s chat, then add your notes and ask it to apply those instructions.
 
-## Rebuild the ZIPs
+## Maintain the catalog
 
-From the repository root, run `python3 scripts/package.py`. The script uses the Python standard library and writes the downloads to `dist/`. The skills themselves are instructions only.
+Put each skill in its own `skills/<name>/` folder with a `SKILL.md` whose frontmatter `name` matches the folder name. Add it to the catalog above and run `python3 scripts/package.py` from the repository root to rebuild the individual and collection ZIPs in `dist/`. Commit the updated ZIPs alongside their sources so GitHub readers can download them directly.
 
-Installation guidance checked 2026-12-01. The vendor pages above are living documentation. [Agent Skills specification](https://agentskills.io/specification) · [Pinned specification revision](https://github.com/agentskills/agentskills/blob/217be548739f21d6008915c29aefe320ea1a90af/docs/specification.mdx)
+Platform-specific upload and manual installation guidance checked 2026-12-01. [Agent Skills specification](https://agentskills.io/specification) · [Pinned specification revision](https://github.com/agentskills/agentskills/blob/217be548739f21d6008915c29aefe320ea1a90af/docs/specification.mdx)
