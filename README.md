@@ -26,6 +26,8 @@ npx skills@latest add desduvauchelle/ai-juicing-skills --skill '*'
 | [Fail Loud](skills/fail-loud/SKILL.md) | Make failures and degraded results visible to users, and verify which path actually ran. | [Single-skill ZIP](dist/fail-loud.zip) |
 | [Thread Card](skills/thread-card/SKILL.md) | Close a work thread with a five-second read of the ask, status, and proof. | [Single-skill ZIP](dist/thread-card.zip) |
 | [Walk Me Through It](skills/walk-me-through-it/SKILL.md) | Talk through your app like you would with a teammate. The agent turns the recording into one brief and can work through the fixes and improvements as a batch. | [Single-skill ZIP](dist/walk-me-through-it.zip) |
+| [Accessibility Scan](skills/accessibility-scan/SKILL.md) | Scan every page template and UI state of your site in a real browser with axe, fix the shared cause, and rescan to show the before and after. | [Single-skill ZIP](dist/accessibility-scan.zip) |
+| [Accessibility Keyboard](skills/accessibility-keyboard/SKILL.md) | Prove the whole site works from the keyboard alone by pressing real keys: focus order, visible focus, traps, and dialogs. | [Single-skill ZIP](dist/accessibility-keyboard.zip) |
 | [Notes to Action Plan](skills/notes-to-action-plan/SKILL.md) | Organizes rough notes into decisions, next actions, and questions. Keeps missing owners and dates explicit. | [Single-skill ZIP](dist/notes-to-action-plan.zip) |
 
 [Download all skills as a ZIP](dist/ai-juicing-skills-all.zip). Extract it to get every skill folder under `skills/`. For agents that accept uploads, use the individual ZIPs.
